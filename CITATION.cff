@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this research code, please cite the associated scientific article."
+title: "Gulf of California Satellite Sea Surface Salinity — Source Code"
+type: software
+authors:
+  - family-names: "Coronado-Álvarez"
+    given-names: "Luz de Lourdes Aurora"
+repository-code: "https://github.com/lucoronado-1308/SSS_Gulf_of_California"
+abstract: "MATLAB and Python scripts supporting validation and analysis of SMOS-BEC sea surface salinity in the Gulf of California."
+preferred-citation:
+  type: article
+  title: "Satellite sea surface salinity suggests a basin-scale hydrographic transition in the Gulf of California during the 2014–2016 climate anomalies"
+  authors:
+    - family-names: "Coronado-Álvarez"
+      given-names: "Luz de Lourdes Aurora"
+    - family-names: "Cervantes-Díaz"
+      given-names: "Gabriela Y."
+    - family-names: "Flores-Trejo"
+      given-names: "Lorena"
+    - family-names: "Hernández-Ayón"
+      given-names: "José Martín"
+    - family-names: "Espinosa-Carreón"
+      given-names: "Leticia T."
+    - family-names: "Zirino"
+      given-names: "Alberto"
+    - family-names: "Norzagaray-López"
+      given-names: "C. Orión"
+    - family-names: "Santiago-García"
+      given-names: "Mauro W."
+  journal: "Regional Studies in Marine Science"
+  year: 2026
