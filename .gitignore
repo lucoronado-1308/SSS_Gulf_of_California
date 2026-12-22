@@ -1,0 +1,18 @@
+# Avoid publishing input/output data or credentials
+.DS_Store
+*.asv
+*.mat
+*.nc
+*.h5
+*.hdf5
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.pdf
+.env
+.env.*
+inputs/
+data/
+outputs/
